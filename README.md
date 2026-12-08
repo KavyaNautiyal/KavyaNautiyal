@@ -1,27 +1,35 @@
 
 [![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Kavya+%F0%9F%91%8B;Aspiring+Backend+Developer;Currently%3A+Learning+Node.js+%26+JavaScript&style=hero&theme=dark)](https://gitshine.com/widgets)
 
-
 # 💫 Hi 👋, I'm Kavya Nautiyal
-Aspiring Backend Developer | Web Development Enthusiast | Learning by Building 🚀
 
-I'm a B.Tech student passionate about web development, backend engineering, and building real-world applications.
+<table> <tr> <td width="65%" valign="top">
 
-- I'm currently working on: A Real-Time Chat Application
+**Aspiring Backend Developer | Web Development Enthusiast 🚀**
 
-- 🌱 I'm currently learning: JavaScript, Node.js, Express.js & Backend Development
+I'm a B.Tech student passionate about web development and backend engineering.
 
-- 📚 I'm following: The Odin Project
+- 🌱 Currently learning: JavaScript, Node.js & Express.js
+- 📚 Following: The Odin Project
+- 🔭 Working on: Real-Time Chat Application
+- 👯 Open to: Web Development & Open Source Projects
+- 🤔 Interested in: APIs, Databases & Backend Architecture
+- ⚡ Fun fact: I love building things from scratch!
 
-- 👯 I'm looking to collaborate on: Beginner-friendly Web Development & Open Source Projects
+</td>
+<td width="35%" align="right" valign="top">
 
-- 🤔 I'm interested in: Backend Architecture, REST APIs, Databases & Real-Time Applications
+<img width="360" height="480" alt="giphy" src="https://github.com/user-attachments/assets/6d116cf6-26c6-4331-90a5-1e7eb7b4bd6d" />
 
-- 💬 Ask me about: HTML, CSS, JavaScript & Web Development
+</td>
+</tr>
+</table>
 
-- ⚡ Fun fact: I enjoy learning how things work behind the scenes and building projects from scratch.
+### 🎯 My Goal
 
-- 🎯 My Current Goal To become a skilled Backend Developer by learning, experimenting, and building real-world projects.
+To become a skilled Backend Developer.
+
+
 
   <a href="https://stats.hyo.dev/stats/KavyaNautiyal"><img src="https://stats.hyo.dev/api/github-stats?login=KavyaNautiyal" width="600" /></a>
 

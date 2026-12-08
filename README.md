@@ -1,4 +1,7 @@
-[![SVG Banners](https://svg-banners.vercel.app/api?type=glitch&text1=KavyaNautiyal&width=800&height=400)](https://github.com/Akshay090/svg-banners)
+
+[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Kavya+%F0%9F%91%8B;Aspiring+Backend+Developer;Currently%3A+Learning+Node.js+%26+JavaScript&style=hero&theme=dark)](https://gitshine.com/widgets)
+
+
 # 💫 Hi 👋, I'm Kavya Nautiyal
 Aspiring Backend Developer | Web Development Enthusiast | Learning by Building 🚀
 
@@ -19,6 +22,10 @@ I'm a B.Tech student passionate about web development, backend engineering, and 
 - ⚡ Fun fact: I enjoy learning how things work behind the scenes and building projects from scratch.
 
 - 🎯 My Current Goal To become a skilled Backend Developer by learning, experimenting, and building real-world projects.
+
+  <a href="https://stats.hyo.dev/stats/KavyaNautiyal"><img src="https://stats.hyo.dev/api/github-stats?login=KavyaNautiyal" width="600" /></a>
+
+  <a href="https://stats.hyo.dev/stats/KavyaNautiyal"><img src="https://stats.hyo.dev/api/github-trophies?login=KavyaNautiyal" width="600" /></a>
 
 
 # 💻 Tech Stack:
